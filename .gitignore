@@ -1,0 +1,15 @@
+# Linux / system files
+*.swp
+*~
+.DS_Store
+.Trash-*
+
+# Telegram cache
+snap/
+*/snap/telegram-desktop/*/tdata/user_data/cache/
+*/snap/telegram-desktop/*/tdata/user_data/media_cache/
+
+# Node / Python
+node_modules/
+__pycache__/
+*.pyc
